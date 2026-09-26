@@ -1,5 +1,7 @@
 import re
 
+import utils.transport
+import utils.session
 with open('contracts/remittance_nft/src/test.rs', 'r') as f:
     content = f.read()
 
